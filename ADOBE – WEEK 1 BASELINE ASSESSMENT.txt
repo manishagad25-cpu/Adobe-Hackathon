@@ -1,0 +1,26 @@
+ADOBE – WEEK 1 BASELINE ASSESSMENT
+
+Challenge: Adobe India Hackathon
+Organizer: Adobe
+Domain: Software Development & Cloud Technologies
+
+Assessment Result:
+Total Questions: 8
+Correct Answers: 7
+Incorrect Answers: 1
+Score: 7/8 (87.5%)
+
+Topics Assessed:
+1. Programming fundamentals
+2. Conditional statements
+3. Loops
+4. Variables
+5. Arrays
+6. Logical reasoning
+7. Debugging
+
+Area to Improve:
+Understanding arrays and indexed data storage in Java.
+
+Learning Goal:
+Improve programming fundamentals, logical reasoning and problem-solving skills.
